@@ -1,0 +1,61 @@
+html{
+    margin: 40px;
+}
+
+
+
+.text-center{
+    font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin-top: -25px;
+}
+
+.card{
+    border: none;
+    background-color: rgba(222, 200, 243, 0.728);
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    margin-right: 60px;
+    margin-left: 60px;
+    box-shadow: 2px 2px 35px rgb(56, 6, 85) ;
+    margin-bottom: 5px;
+    
+}
+
+.btn-primary{
+    background-color: rgba(141, 93, 186, 0.846);
+    border: none;
+    color: black;
+}
+
+.btn:hover{
+ background-color: rgb(86, 10, 117);
+}
+
+h4{
+    text-align: center;
+     font-family: "Merriweather", serif;
+     font-weight: 400;
+     margin-bottom: 25px;
+}
+
+.btn-warning{
+    background-color: rgba(141, 93, 186, 0.846);
+    border: none;
+    margin-left: 35px;
+
+}
+
+
+
+.btn-warning:hover{
+ color: aliceblue;
+}
